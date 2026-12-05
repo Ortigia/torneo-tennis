@@ -1,0 +1,457 @@
+{
+  "meta": {
+    "revision": 0,
+    "updatedAt": null,
+    "updatedBy": null
+  },
+  "config": {
+    "campi": 3,
+    "slotMin": 25,
+    "start": "09:00",
+    "giorni": 1
+  },
+  "groups": {
+    "A": {
+      "name": "Girone A",
+      "players": [
+        "Giocatore 6",
+        "Giocatore 3",
+        "Giocatore 8",
+        "Giocatore 2"
+      ],
+      "matches": [
+        {
+          "id": "A1",
+          "turn": "T1",
+          "p1": 0,
+          "p2": 3,
+          "s1": "",
+          "s2": ""
+        },
+        {
+          "id": "A2",
+          "turn": "T1",
+          "p1": 1,
+          "p2": 2,
+          "s1": "",
+          "s2": ""
+        },
+        {
+          "id": "A3",
+          "turn": "T2",
+          "p1": 0,
+          "p2": 2,
+          "s1": "",
+          "s2": ""
+        },
+        {
+          "id": "A4",
+          "turn": "T2",
+          "p1": 1,
+          "p2": 3,
+          "s1": "",
+          "s2": ""
+        },
+        {
+          "id": "A5",
+          "turn": "T3",
+          "p1": 0,
+          "p2": 1,
+          "s1": "",
+          "s2": ""
+        },
+        {
+          "id": "A6",
+          "turn": "T3",
+          "p1": 2,
+          "p2": 3,
+          "s1": "",
+          "s2": ""
+        }
+      ]
+    },
+    "B": {
+      "name": "Girone B",
+      "players": [
+        "Giocatore 15",
+        "Giocatore 16",
+        "Giocatore 13",
+        "Giocatore 7"
+      ],
+      "matches": [
+        {
+          "id": "B1",
+          "turn": "T1",
+          "p1": 0,
+          "p2": 3,
+          "s1": "",
+          "s2": ""
+        },
+        {
+          "id": "B2",
+          "turn": "T1",
+          "p1": 1,
+          "p2": 2,
+          "s1": "",
+          "s2": ""
+        },
+        {
+          "id": "B3",
+          "turn": "T2",
+          "p1": 0,
+          "p2": 2,
+          "s1": "",
+          "s2": ""
+        },
+        {
+          "id": "B4",
+          "turn": "T2",
+          "p1": 1,
+          "p2": 3,
+          "s1": "",
+          "s2": ""
+        },
+        {
+          "id": "B5",
+          "turn": "T3",
+          "p1": 0,
+          "p2": 1,
+          "s1": "",
+          "s2": ""
+        },
+        {
+          "id": "B6",
+          "turn": "T3",
+          "p1": 2,
+          "p2": 3,
+          "s1": "",
+          "s2": ""
+        }
+      ]
+    },
+    "C": {
+      "name": "Girone C",
+      "players": [
+        "Giocatore 9",
+        "Giocatore 14",
+        "Giocatore 11",
+        "Giocatore 5"
+      ],
+      "matches": [
+        {
+          "id": "C1",
+          "turn": "T1",
+          "p1": 0,
+          "p2": 3,
+          "s1": "",
+          "s2": ""
+        },
+        {
+          "id": "C2",
+          "turn": "T1",
+          "p1": 1,
+          "p2": 2,
+          "s1": "",
+          "s2": ""
+        },
+        {
+          "id": "C3",
+          "turn": "T2",
+          "p1": 0,
+          "p2": 2,
+          "s1": "",
+          "s2": ""
+        },
+        {
+          "id": "C4",
+          "turn": "T2",
+          "p1": 1,
+          "p2": 3,
+          "s1": "",
+          "s2": ""
+        },
+        {
+          "id": "C5",
+          "turn": "T3",
+          "p1": 0,
+          "p2": 1,
+          "s1": "",
+          "s2": ""
+        },
+        {
+          "id": "C6",
+          "turn": "T3",
+          "p1": 2,
+          "p2": 3,
+          "s1": "",
+          "s2": ""
+        }
+      ]
+    },
+    "D": {
+      "name": "Girone D",
+      "players": [
+        "Giocatore 1",
+        "Giocatore 12",
+        "Giocatore 4",
+        "Giocatore 10"
+      ],
+      "matches": [
+        {
+          "id": "D1",
+          "turn": "T1",
+          "p1": 0,
+          "p2": 3,
+          "s1": "",
+          "s2": ""
+        },
+        {
+          "id": "D2",
+          "turn": "T1",
+          "p1": 1,
+          "p2": 2,
+          "s1": "",
+          "s2": ""
+        },
+        {
+          "id": "D3",
+          "turn": "T2",
+          "p1": 0,
+          "p2": 2,
+          "s1": "",
+          "s2": ""
+        },
+        {
+          "id": "D4",
+          "turn": "T2",
+          "p1": 1,
+          "p2": 3,
+          "s1": "",
+          "s2": ""
+        },
+        {
+          "id": "D5",
+          "turn": "T3",
+          "p1": 0,
+          "p2": 1,
+          "s1": "",
+          "s2": ""
+        },
+        {
+          "id": "D6",
+          "turn": "T3",
+          "p1": 2,
+          "p2": 3,
+          "s1": "",
+          "s2": ""
+        }
+      ]
+    }
+  },
+  "ko": {
+    "size": 16,
+    "byes": 0,
+    "rounds": [
+      {
+        "key": "r1",
+        "title": "Ottavi di finale",
+        "matches": [
+          {
+            "id": "r1-1",
+            "short": "Ottavo 1",
+            "label": "Ottavo 1 (#1 vs #16)",
+            "t1": "Seed #1",
+            "t2": "Seed #16",
+            "s1": "",
+            "s2": "",
+            "seeds": [
+              1,
+              16
+            ]
+          },
+          {
+            "id": "r1-2",
+            "short": "Ottavo 2",
+            "label": "Ottavo 2 (#8 vs #9)",
+            "t1": "Seed #8",
+            "t2": "Seed #9",
+            "s1": "",
+            "s2": "",
+            "seeds": [
+              8,
+              9
+            ]
+          },
+          {
+            "id": "r1-3",
+            "short": "Ottavo 3",
+            "label": "Ottavo 3 (#4 vs #13)",
+            "t1": "Seed #4",
+            "t2": "Seed #13",
+            "s1": "",
+            "s2": "",
+            "seeds": [
+              4,
+              13
+            ]
+          },
+          {
+            "id": "r1-4",
+            "short": "Ottavo 4",
+            "label": "Ottavo 4 (#5 vs #12)",
+            "t1": "Seed #5",
+            "t2": "Seed #12",
+            "s1": "",
+            "s2": "",
+            "seeds": [
+              5,
+              12
+            ]
+          },
+          {
+            "id": "r1-5",
+            "short": "Ottavo 5",
+            "label": "Ottavo 5 (#2 vs #15)",
+            "t1": "Seed #2",
+            "t2": "Seed #15",
+            "s1": "",
+            "s2": "",
+            "seeds": [
+              2,
+              15
+            ]
+          },
+          {
+            "id": "r1-6",
+            "short": "Ottavo 6",
+            "label": "Ottavo 6 (#7 vs #10)",
+            "t1": "Seed #7",
+            "t2": "Seed #10",
+            "s1": "",
+            "s2": "",
+            "seeds": [
+              7,
+              10
+            ]
+          },
+          {
+            "id": "r1-7",
+            "short": "Ottavo 7",
+            "label": "Ottavo 7 (#3 vs #14)",
+            "t1": "Seed #3",
+            "t2": "Seed #14",
+            "s1": "",
+            "s2": "",
+            "seeds": [
+              3,
+              14
+            ]
+          },
+          {
+            "id": "r1-8",
+            "short": "Ottavo 8",
+            "label": "Ottavo 8 (#6 vs #11)",
+            "t1": "Seed #6",
+            "t2": "Seed #11",
+            "s1": "",
+            "s2": "",
+            "seeds": [
+              6,
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "key": "r2",
+        "title": "Quarti di finale",
+        "matches": [
+          {
+            "id": "r2-1",
+            "short": "Quarto 1",
+            "label": "Quarto 1",
+            "t1": "",
+            "t2": "",
+            "s1": "",
+            "s2": ""
+          },
+          {
+            "id": "r2-2",
+            "short": "Quarto 2",
+            "label": "Quarto 2",
+            "t1": "",
+            "t2": "",
+            "s1": "",
+            "s2": ""
+          },
+          {
+            "id": "r2-3",
+            "short": "Quarto 3",
+            "label": "Quarto 3",
+            "t1": "",
+            "t2": "",
+            "s1": "",
+            "s2": ""
+          },
+          {
+            "id": "r2-4",
+            "short": "Quarto 4",
+            "label": "Quarto 4",
+            "t1": "",
+            "t2": "",
+            "s1": "",
+            "s2": ""
+          }
+        ]
+      },
+      {
+        "key": "r3",
+        "title": "Semifinali",
+        "matches": [
+          {
+            "id": "r3-1",
+            "short": "Semifinale 1",
+            "label": "Semifinale 1",
+            "t1": "",
+            "t2": "",
+            "s1": "",
+            "s2": ""
+          },
+          {
+            "id": "r3-2",
+            "short": "Semifinale 2",
+            "label": "Semifinale 2",
+            "t1": "",
+            "t2": "",
+            "s1": "",
+            "s2": ""
+          }
+        ]
+      },
+      {
+        "key": "r4",
+        "title": "Finale",
+        "matches": [
+          {
+            "id": "r4-1",
+            "short": "Finale",
+            "label": "🏆 Finale 1°/2° posto",
+            "t1": "",
+            "t2": "",
+            "s1": "",
+            "s2": ""
+          }
+        ]
+      }
+    ],
+    "third": {
+      "id": "third",
+      "short": "Finale 3°/4°",
+      "label": "🥉 Finale 3°/4° posto",
+      "t1": "Perd. Semifinale 1",
+      "t2": "Perd. Semifinale 2",
+      "s1": "",
+      "s2": ""
+    }
+  }
+}

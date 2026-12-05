@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Torneo di Tennis · Tabellone</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <noscript><div class="noscript-msg">Per visualizzare il tabellone è necessario abilitare JavaScript.</div></noscript>
+  <div id="app"><p class="loading">Caricamento tabellone…</p></div>
+
+  <script>window.APP_MODE = 'public';</script>
+  <script src="assets/app.js"></script>
+  <script>
+    loadPublic();
+    setInterval(loadPublic, CONFIG.refreshMs);
+  </script>
+</body>
+</html>

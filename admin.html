@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Admin · Torneo di Tennis</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <noscript><div class="noscript-msg">Per usare l'area admin è necessario abilitare JavaScript.</div></noscript>
+
+  <div id="login" class="login-wrap">
+    <div class="login-card">
+      <h1>🔐 Area admin · Torneo di Tennis</h1>
+      <div id="loginError" class="login-error" hidden></div>
+      <p id="loginLoading" class="hint">Caricamento…</p>
+
+      <div id="panelPassword" hidden>
+        <p>Inserisci la password amministratore per modificare i dati del torneo.</p>
+        <input type="password" id="pwdInput" placeholder="Password" autocomplete="current-password">
+        <button class="btn-clay" id="loginBtn" onclick="adminLogin()">Accedi</button>
+        <p class="login-link"><a href="#" onclick="showPanel('setup'); return false;">Aggiorna token o cambia password</a></p>
+      </div>
+
+      <div id="panelSetup" hidden>
+        <p>Configurazione dell'accesso. Incolla il <strong>token GitHub</strong> (<em>Contents: Read and write</em> su questo repository) e scegli la password admin: da quel momento per entrare basterà la password, su qualsiasi dispositivo.</p>
+        <input type="password" id="tokenInput" placeholder="Token GitHub (github_pat_…)" autocomplete="off">
+        <input type="password" id="newPwd" placeholder="Password admin (min. 6 caratteri)" autocomplete="new-password">
+        <input type="password" id="newPwd2" placeholder="Ripeti la password" autocomplete="new-password">
+        <button class="btn-clay" id="setupBtn" onclick="adminSetup()">Salva e accedi</button>
+        <p class="login-link" id="backLink" hidden><a href="#" onclick="showPanel('password'); return false;">Torna al login con password</a></p>
+      </div>
+    </div>
+  </div>
+
+  <div id="app" hidden></div>
+
+  <!-- Libreria per leggere i file Excel (facoltativa: serve solo per "Carica da Excel") -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+  <script>window.APP_MODE = 'admin';</script>
+  <script src="assets/app.js"></script>
+  <script src="assets/admin.js"></script>
+</body>
+</html>
