@@ -126,5 +126,101 @@
     "rif": "Nuovo torneo: 8 giocatori, 2 gironi, tabellone da 8",
     "prima": "",
     "dopo": ""
+  },
+  {
+    "ts": "2026-12-05T09:35:49.008Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone A · T1 · 1) BELLARDITA A. vs CAMPISI A.",
+    "prima": "—",
+    "dopo": "4-2"
+  },
+  {
+    "ts": "2026-12-05T09:35:49.008Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone A · T1 · GENOVESE F. vs OCCHIPINTI C.",
+    "prima": "—",
+    "dopo": "4-2"
+  },
+  {
+    "ts": "2026-12-05T09:35:49.008Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone A · T2 · 1) BELLARDITA A. vs OCCHIPINTI C.",
+    "prima": "—",
+    "dopo": "4-3"
+  },
+  {
+    "ts": "2026-12-05T09:35:49.008Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone A · T2 · GENOVESE F. vs CAMPISI A.",
+    "prima": "—",
+    "dopo": "3-4"
+  },
+  {
+    "ts": "2026-12-05T09:35:49.008Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone A · T3 · 1) BELLARDITA A. vs GENOVESE F.",
+    "prima": "—",
+    "dopo": "4-2"
+  },
+  {
+    "ts": "2026-12-05T09:35:49.008Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone A · T3 · OCCHIPINTI C. vs CAMPISI A.",
+    "prima": "—",
+    "dopo": "1-4"
+  },
+  {
+    "ts": "2026-12-05T09:35:49.008Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone B · T1 · 2) BETTO A. vs BONGIORNO P.",
+    "prima": "—",
+    "dopo": "4-1"
+  },
+  {
+    "ts": "2026-12-05T09:35:49.008Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone B · T1 · CASTROGIOVANNI R. vs APARO F.",
+    "prima": "—",
+    "dopo": "4-3"
+  },
+  {
+    "ts": "2026-12-05T09:35:49.008Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone B · T2 · 2) BETTO A. vs APARO F.",
+    "prima": "—",
+    "dopo": "4-2"
+  },
+  {
+    "ts": "2026-12-05T09:35:49.008Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone B · T2 · CASTROGIOVANNI R. vs BONGIORNO P.",
+    "prima": "—",
+    "dopo": "2-4"
+  },
+  {
+    "ts": "2026-12-05T09:35:49.008Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone B · T3 · 2) BETTO A. vs CASTROGIOVANNI R.",
+    "prima": "—",
+    "dopo": "4-2"
+  },
+  {
+    "ts": "2026-12-05T09:35:49.008Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone B · T3 · APARO F. vs BONGIORNO P.",
+    "prima": "—",
+    "dopo": "4-3"
   }
 ]
