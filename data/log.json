@@ -238,5 +238,13 @@
     "rif": "Nuovo torneo: 8 giocatori, 2 gironi, tabellone da 8",
     "prima": "",
     "dopo": ""
+  },
+  {
+    "ts": "2026-12-05T09:48:37.422Z",
+    "utente": "Ortigia",
+    "tipo": "azione",
+    "rif": "Importazione da file JSON",
+    "prima": "",
+    "dopo": ""
   }
 ]
