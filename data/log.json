@@ -6,5 +6,101 @@
     "rif": "Nuovo torneo: 8 giocatori, 2 gironi, tabellone da 8",
     "prima": "",
     "dopo": ""
+  },
+  {
+    "ts": "2026-12-05T09:27:31.968Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone A · T1 · 2b vs 3c",
+    "prima": "—",
+    "dopo": "3-4"
+  },
+  {
+    "ts": "2026-12-05T09:27:31.968Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone A · T1 · 5e vs 6f",
+    "prima": "—",
+    "dopo": "2-4"
+  },
+  {
+    "ts": "2026-12-05T09:27:31.968Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone A · T2 · 2b vs 6f",
+    "prima": "—",
+    "dopo": "4-2"
+  },
+  {
+    "ts": "2026-12-05T09:27:31.968Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone A · T2 · 5e vs 3c",
+    "prima": "—",
+    "dopo": "3-4"
+  },
+  {
+    "ts": "2026-12-05T09:27:31.968Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone A · T3 · 2b vs 5e",
+    "prima": "—",
+    "dopo": "1-4"
+  },
+  {
+    "ts": "2026-12-05T09:27:31.968Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone A · T3 · 6f vs 3c",
+    "prima": "—",
+    "dopo": "4-2"
+  },
+  {
+    "ts": "2026-12-05T09:27:31.968Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone B · T1 · 4d vs 7g",
+    "prima": "—",
+    "dopo": "3-4"
+  },
+  {
+    "ts": "2026-12-05T09:27:31.968Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone B · T1 · 1a vs 8h",
+    "prima": "—",
+    "dopo": "2-4"
+  },
+  {
+    "ts": "2026-12-05T09:27:31.968Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone B · T2 · 4d vs 8h",
+    "prima": "—",
+    "dopo": "4-1"
+  },
+  {
+    "ts": "2026-12-05T09:27:31.968Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone B · T2 · 1a vs 7g",
+    "prima": "—",
+    "dopo": "4-2"
+  },
+  {
+    "ts": "2026-12-05T09:27:31.968Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone B · T3 · 4d vs 1a",
+    "prima": "—",
+    "dopo": "2-4"
+  },
+  {
+    "ts": "2026-12-05T09:27:31.968Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone B · T3 · 8h vs 7g",
+    "prima": "—",
+    "dopo": "3-4"
   }
 ]
