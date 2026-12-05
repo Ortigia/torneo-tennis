@@ -1,7 +1,7 @@
 {
   "meta": {
-    "revision": 2,
-    "updatedAt": "2026-12-05T09:27:31.968Z",
+    "revision": 3,
+    "updatedAt": "2026-12-05T09:29:53.629Z",
     "updatedBy": "Ortigia"
   },
   "config": {
@@ -142,8 +142,8 @@
             "id": "r1-1",
             "short": "Quarto 1",
             "label": "Quarto 1 (#1 vs #8)",
-            "t1": "Seed #1",
-            "t2": "Seed #8",
+            "t1": "#1 6f (1°A)",
+            "t2": "#8 8h (4°B)",
             "s1": "",
             "s2": "",
             "seeds": [
@@ -155,8 +155,8 @@
             "id": "r1-2",
             "short": "Quarto 2",
             "label": "Quarto 2 (#4 vs #5)",
-            "t1": "Seed #4",
-            "t2": "Seed #5",
+            "t1": "#4 7g (2°B)",
+            "t2": "#5 5e (3°A)",
             "s1": "",
             "s2": "",
             "seeds": [
@@ -168,8 +168,8 @@
             "id": "r1-3",
             "short": "Quarto 3",
             "label": "Quarto 3 (#2 vs #7)",
-            "t1": "Seed #2",
-            "t2": "Seed #7",
+            "t1": "#2 1a (1°B)",
+            "t2": "#7 2b (4°A)",
             "s1": "",
             "s2": "",
             "seeds": [
@@ -181,8 +181,8 @@
             "id": "r1-4",
             "short": "Quarto 4",
             "label": "Quarto 4 (#3 vs #6)",
-            "t1": "Seed #3",
-            "t2": "Seed #6",
+            "t1": "#3 3c (2°A)",
+            "t2": "#6 4d (3°B)",
             "s1": "",
             "s2": "",
             "seeds": [
