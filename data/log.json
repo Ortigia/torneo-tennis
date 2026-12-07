@@ -246,5 +246,61 @@
     "rif": "Importazione da file JSON",
     "prima": "",
     "dopo": ""
+  },
+  {
+    "ts": "2026-12-07T18:53:55.597Z",
+    "utente": "Ortigia",
+    "tipo": "azione",
+    "rif": "Nuovo torneo: 4 giocatori, 1 gironi, tabellone da 4",
+    "prima": "",
+    "dopo": ""
+  },
+  {
+    "ts": "2026-12-07T18:53:55.597Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone A · T1 · Peppe vs Ivan",
+    "prima": "—",
+    "dopo": "5-4"
+  },
+  {
+    "ts": "2026-12-07T18:53:55.597Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone A · T1 · Mario vs Maurizio",
+    "prima": "—",
+    "dopo": "5-4"
+  },
+  {
+    "ts": "2026-12-07T18:53:55.597Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone A · T2 · Peppe vs Maurizio",
+    "prima": "—",
+    "dopo": "4-1"
+  },
+  {
+    "ts": "2026-12-07T18:53:55.597Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone A · T2 · Mario vs Ivan",
+    "prima": "—",
+    "dopo": "4-2"
+  },
+  {
+    "ts": "2026-12-07T18:53:55.597Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone A · T3 · Peppe vs Mario",
+    "prima": "—",
+    "dopo": "3-4"
+  },
+  {
+    "ts": "2026-12-07T18:53:55.597Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone A · T3 · Maurizio vs Ivan",
+    "prima": "—",
+    "dopo": "5-3"
   }
 ]

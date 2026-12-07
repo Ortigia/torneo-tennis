@@ -1,7 +1,7 @@
 {
   "meta": {
-    "revision": 8,
-    "updatedAt": "2026-12-05T09:48:37.422Z",
+    "revision": 9,
+    "updatedAt": "2026-12-07T18:53:55.597Z",
     "updatedBy": "Ortigia"
   },
   "config": {
@@ -14,10 +14,10 @@
     "A": {
       "name": "Girone A",
       "players": [
-        "1) BELLARDITA A.",
-        "GENOVESE F.",
-        "OCCHIPINTI C.",
-        "CAMPISI A."
+        "Peppe",
+        "Mario",
+        "Maurizio",
+        "Ivan"
       ],
       "matches": [
         {
@@ -25,16 +25,16 @@
           "turn": "T1",
           "p1": 0,
           "p2": 3,
-          "s1": "4",
-          "s2": "2"
+          "s1": "5",
+          "s2": "4"
         },
         {
           "id": "A2",
           "turn": "T1",
           "p1": 1,
           "p2": 2,
-          "s1": "4",
-          "s2": "2"
+          "s1": "5",
+          "s2": "4"
         },
         {
           "id": "A3",
@@ -42,186 +42,77 @@
           "p1": 0,
           "p2": 2,
           "s1": "4",
-          "s2": "3"
+          "s2": "1"
         },
         {
           "id": "A4",
           "turn": "T2",
           "p1": 1,
           "p2": 3,
-          "s1": "3",
-          "s2": "4"
+          "s1": "4",
+          "s2": "2"
         },
         {
           "id": "A5",
           "turn": "T3",
           "p1": 0,
           "p2": 1,
-          "s1": "4",
-          "s2": "2"
+          "s1": "3",
+          "s2": "4"
         },
         {
           "id": "A6",
           "turn": "T3",
           "p1": 2,
           "p2": 3,
-          "s1": "1",
-          "s2": "4"
-        }
-      ]
-    },
-    "B": {
-      "name": "Girone B",
-      "players": [
-        "2) BETTO A.",
-        "CASTROGIOVANNI R.",
-        "APARO F.",
-        "BONGIORNO P."
-      ],
-      "matches": [
-        {
-          "id": "B1",
-          "turn": "T1",
-          "p1": 0,
-          "p2": 3,
-          "s1": "4",
-          "s2": "1"
-        },
-        {
-          "id": "B2",
-          "turn": "T1",
-          "p1": 1,
-          "p2": 2,
-          "s1": "4",
-          "s2": "3"
-        },
-        {
-          "id": "B3",
-          "turn": "T2",
-          "p1": 0,
-          "p2": 2,
-          "s1": "4",
-          "s2": "2"
-        },
-        {
-          "id": "B4",
-          "turn": "T2",
-          "p1": 1,
-          "p2": 3,
-          "s1": "2",
-          "s2": "4"
-        },
-        {
-          "id": "B5",
-          "turn": "T3",
-          "p1": 0,
-          "p2": 1,
-          "s1": "4",
-          "s2": "2"
-        },
-        {
-          "id": "B6",
-          "turn": "T3",
-          "p1": 2,
-          "p2": 3,
-          "s1": "4",
+          "s1": "5",
           "s2": "3"
         }
       ]
     }
   },
   "ko": {
-    "size": 8,
+    "size": 4,
     "byes": 0,
     "rounds": [
       {
         "key": "r1",
-        "title": "Quarti di finale",
+        "title": "Semifinali",
         "matches": [
           {
             "id": "r1-1",
-            "short": "Quarto 1",
-            "label": "Quarto 1 (#1 vs #8)",
-            "t1": "#1 2) BETTO A. (1°B)",
-            "t2": "#8 OCCHIPINTI C. (4°A)",
+            "short": "Semifinale 1",
+            "label": "Semifinale 1 (#1 vs #4)",
+            "t1": "Seed #1",
+            "t2": "Seed #4",
             "s1": "",
             "s2": "",
             "seeds": [
               1,
-              8
+              4
             ]
           },
           {
             "id": "r1-2",
-            "short": "Quarto 2",
-            "label": "Quarto 2 (#4 vs #5)",
-            "t1": "#4 APARO F. (2°B)",
-            "t2": "#5 GENOVESE F. (3°A)",
-            "s1": "",
-            "s2": "",
-            "seeds": [
-              4,
-              5
-            ]
-          },
-          {
-            "id": "r1-3",
-            "short": "Quarto 3",
-            "label": "Quarto 3 (#2 vs #7)",
-            "t1": "#2 1) BELLARDITA A. (1°A)",
-            "t2": "#7 CASTROGIOVANNI R. (4°B)",
+            "short": "Semifinale 2",
+            "label": "Semifinale 2 (#2 vs #3)",
+            "t1": "Seed #2",
+            "t2": "Seed #3",
             "s1": "",
             "s2": "",
             "seeds": [
               2,
-              7
-            ]
-          },
-          {
-            "id": "r1-4",
-            "short": "Quarto 4",
-            "label": "Quarto 4 (#3 vs #6)",
-            "t1": "#3 CAMPISI A. (2°A)",
-            "t2": "#6 BONGIORNO P. (3°B)",
-            "s1": "",
-            "s2": "",
-            "seeds": [
-              3,
-              6
+              3
             ]
           }
         ]
       },
       {
         "key": "r2",
-        "title": "Semifinali",
-        "matches": [
-          {
-            "id": "r2-1",
-            "short": "Semifinale 1",
-            "label": "Semifinale 1",
-            "t1": "Vinc. Quarto 1",
-            "t2": "Vinc. Quarto 2",
-            "s1": "",
-            "s2": ""
-          },
-          {
-            "id": "r2-2",
-            "short": "Semifinale 2",
-            "label": "Semifinale 2",
-            "t1": "Vinc. Quarto 3",
-            "t2": "Vinc. Quarto 4",
-            "s1": "",
-            "s2": ""
-          }
-        ]
-      },
-      {
-        "key": "r3",
         "title": "Finale",
         "matches": [
           {
-            "id": "r3-1",
+            "id": "r2-1",
             "short": "Finale",
             "label": "🏆 Finale 1°/2° posto",
             "t1": "Vinc. Semifinale 1",
